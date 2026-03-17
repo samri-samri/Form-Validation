@@ -1,0 +1,71 @@
+*{
+padding: 0;
+margin: 0;
+}
+
+:root{
+  --sucess-color:rgb(106, 226, 106);
+  --error-color:rgb(255, 37, 37);
+}
+body{
+  height:100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.form{
+  display: flex;
+  flex-direction: column;
+ width:30%;
+ height:80vh;
+ background-color: antiquewhite;
+
+ border: 2px solid rgb(4, 255, 213);
+ border-radius: 30px;
+ box-shadow: 20px black;
+}
+.content_container{
+  
+  display:flex;
+  flex-direction: column;
+  padding: 10px 10px 10px 10px;
+  
+}
+.content_container input{
+border-radius: 5px;
+height: 20px;
+border-color: aquamarine;
+
+  
+}
+.sign_up{
+  text-align: center;
+}
+.submit{
+  width:30%;
+  height:15%;
+  align-self: center;
+  border-radius: 50px;
+  background-color: green;
+  color: aliceblue;
+}
+.submit:hover{
+width: 35%;
+height:20%;
+background-color: rgb(58, 23, 124);
+}
+.downMessage{
+  visibility: hidden;
+}
+.content_container.error input{
+
+border: 1px solid var(--error-color) ;
+}
+.content_container.error p{
+
+ visibility: visible;
+}
+.content_container.success input{
+  border:1px solid var(--sucess-color);
+}
